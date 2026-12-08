@@ -1,0 +1,20 @@
+{
+  "name": "mdict_utils",
+  "package": "mdict-utils",
+  "version": "1.0.0",
+  "title": "مكتبة mdict_utils — مكتبة mdict_utils للغة APL للغة APL",
+  "description": "مكتبة mdict_utils للغة APL. كلمات عربية للغة APL تلف حزمة mdict_utils.",
+  "entry": "mdict_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mdict-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mdict_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mdict_utils"
+}
